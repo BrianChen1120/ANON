@@ -53,9 +53,7 @@ Training code and data-processing scripts will be released later.
 ## Why ANON?
 
 <!-- VIDEO_WHY -->
-
-
-
+https://github.com/user-attachments/assets/82752ced-669f-4406-b519-dbbc0229b6d6
 
 ## License
 
