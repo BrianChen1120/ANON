@@ -1,0 +1,17 @@
+# versions used for every number in the paper (CUDA 12.8 wheels; tested on an RTX 5080; peak GPU memory 9.4 GB)
+torch==2.9.1
+torchvision==0.24.1
+transformers==5.12.1
+fla-core==0.5.1   # Qwen3.5 gated-delta-rule kernels (module `fla`); without it the rationale text drifts from the paper's outputs
+ms-swift==4.4.1
+peft==0.19.1
+accelerate==1.12.0
+qwen-vl-utils==0.0.14
+huggingface_hub==1.24.0
+safetensors==0.7.0
+tokenizers==0.22.2
+numpy==1.26.4
+pillow==11.3.0
+# pulled in by ms-swift; pinned because newer pyarrow needs NumPy 2 (found by a clean-env test, 11-30)
+pyarrow==23.0.0
+modelscope==1.38.1
