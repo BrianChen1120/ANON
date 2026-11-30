@@ -15,6 +15,10 @@ Kuan-Lin Chen<sup>1</sup> · Yuan-Kang Lee<sup>2</sup> · Chia-Che Chang<sup>2</
 
 <!-- VIDEO_DEMO -->
 
+https://github.com/user-attachments/assets/279e581f-84fd-400e-bdb7-d8463ac96075
+
+
+
 ANON reads a badly framed photo and outputs how far to expand each side (%) plus a short rationale; any outpainter then fills the new canvas.
 
 ![teaser](assets/teaser.jpg)
@@ -49,6 +53,9 @@ Training code and data-processing scripts will be released later.
 ## Why ANON?
 
 <!-- VIDEO_WHY -->
+
+
+
 
 ## License
 
